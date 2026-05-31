@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            INFORMATION FORM
+        </title>
+    </head>
+    <body>
+        <form>
+            <table border="1"width="1000px">
+                <tr>
+                    <th width="500" style="background-color: pink;">
+                        Name
+                    </th>
+                    <th width="500" style="background-color: pink;">
+                        Value
+                    </th>
+                </tr>
+                <tr>
+                    <td>Name</td>
+                    <td>
+                        <input size="70px" type="text">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Sex</td>
+                    <td>
+                        <input type="radio"value="Female"id="Male"name="Male_status">
+                        <label>Female</label>
+                        <br>
+                        <input type="radio"value="Male"id="Female"name="Male_status">
+                        <label>Male</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Eye color</td>
+                    <td>
+                        <select>
+                            <option>Green</option>
+                            <option>black</option>
+                            <option>red</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Checkm all that apply</td>
+                    <td>
+                        <input type="checkbox"Value="over1"id="一"name="over">
+                        <label for="一">Over 6 feet tall</label>
+                        <br>
+                        <input type="checkbox"value="over2"id="二"name="over">
+                        <label for="二">Over 200 pounds</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label id="address">
+                            <span style="font-size: 20px">Describe your athletic ability:</span>
+                        </label>
+                        <br>
+                        <textarea id="address"rows="5"cols="135"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">
+                        <input size="135px"type="submit"value="Enter My Information">
+                    </th>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
